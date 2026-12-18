@@ -2,8 +2,6 @@
 
 A lightweight collaborative document editor: create and format documents in the browser, import files, and share them with teammates as editors or viewers.
 
-**Live demo:** _<add Render URL here>_ · **Walkthrough video:** see `VIDEO_URL.txt`
-
 ## Demo accounts
 
 All accounts use the password **`password123`**. The login page also has one-click buttons for each.
